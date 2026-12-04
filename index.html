@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Course Explorer</title>
+
+    <!-- Offline Tailwind CSS -->
+    <link rel="stylesheet" href="tailwind.min.css">
+</head>
+
+<body class="bg-gray-100 text-gray-800">
+
+    <!-- NAVBAR -->
+    <header class="bg-blue-900 text-white shadow">
+        <nav class="container mx-auto p-4 flex flex-wrap justify-between items-center">
+
+            <h2 class="text-2xl font-bold">
+                EduLearn
+            </h2>
+
+            <div class="flex flex-wrap gap-5 mt-3 sm:mt-0">
+                <a href="#home" class="hover:text-yellow-300">Home</a>
+                <a href="#courses" class="hover:text-yellow-300">Courses</a>
+                <a href="#enroll" class="hover:text-yellow-300">Enroll Now</a>
+                <a href="#contact" class="hover:text-yellow-300">Contact</a>
+            </div>
+
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="container mx-auto p-6">
+
+        <div class="bg-white rounded-xl shadow overflow-hidden">
+
+            <img src="images/course-hero.jpg" alt="Online Learning" class="w-full h-64 object-cover">
+
+            <div class="p-8 text-center">
+
+                <h1 class="text-4xl font-bold text-blue-900 mb-4">
+                    Online Course Explorer
+                </h1>
+
+                <p class="text-gray-600 mb-5">
+                    Explore new skills and build your future
+                    with our professional courses.
+                </p>
+
+                <a href="#courses" class="bg-blue-700 text-white px-6 py-3 rounded-lg">
+                    Explore Courses
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- COURSES SECTION -->
+    <main class="container mx-auto p-6">
+
+        <section id="courses">
+
+            <h2 class="text-3xl font-bold text-center mb-8">
+                Our Popular Courses
+            </h2>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+                <!-- CARD 1 -->
+                <div class="bg-white rounded-xl shadow overflow-hidden">
+
+                    <img src="images/course-web.jpg" alt="Web Development" class="w-full h-48 object-cover">
+
+                    <div class="p-5">
+
+                        <h3 class="text-xl font-bold mb-2">
+                            Web Development Bootcamp
+                        </h3>
+
+                        <p class="text-gray-600 mb-2">
+                            12 Weeks / Beginner to Advanced
+                        </p>
+
+                        <p class="text-blue-700 font-bold">
+                            Rs. 15,000 per learner
+                        </p>
+
+                    </div>
+                </div>
+
+                <!-- CARD 2 -->
+                <div class="bg-white rounded-xl shadow overflow-hidden">
+
+                    <img src="images/course-data.jpg" alt="Data Science" class="w-full h-48 object-cover">
+
+                    <div class="p-5">
+
+                        <h3 class="text-xl font-bold mb-2">
+                            Data Science Fundamentals
+                        </h3>
+
+                        <p class="text-gray-600 mb-2">
+                            10 Weeks / Python & Analytics
+                        </p>
+
+                        <p class="text-blue-700 font-bold">
+                            Rs. 18,000 per learner
+                        </p>
+
+                    </div>
+                </div>
+
+                <!-- CARD 3 -->
+                <div class="bg-white rounded-xl shadow overflow-hidden">
+
+                    <img src="images/course-design.jpg" alt="UI UX Design" class="w-full h-48 object-cover">
+
+                    <div class="p-5">
+
+                        <h3 class="text-xl font-bold mb-2">
+                            UI/UX Design Sprint
+                        </h3>
+
+                        <p class="text-gray-600 mb-2">
+                            6 Weeks / Design & Prototyping
+                        </p>
+
+                        <p class="text-blue-700 font-bold">
+                            Rs. 9,000 per learner
+                        </p>
+
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ENROLLMENT FORM -->
+        <section id="enroll" class="my-12">
+
+            <div class="max-w-xl mx-auto bg-white p-8 rounded-xl shadow">
+
+                <h2 class="text-3xl font-bold text-center mb-6">
+                    Course Enrollment
+                </h2>
+
+                <form id="enrollForm">
+
+                    <label class="block font-semibold mb-2">
+                        Learner Name
+                    </label>
+
+                    <input type="text" id="name" placeholder="Enter your name" class="w-full border p-3 rounded mb-4"
+                        required>
+
+                    <label class="block font-semibold mb-2">
+                        Email Address
+                    </label>
+
+                    <input type="email" id="email" placeholder="Enter your email" class="w-full border p-3 rounded mb-4"
+                        required>
+
+                    <label class="block font-semibold mb-2">
+                        Select Course
+                    </label>
+
+                    <select id="course" class="w-full border p-3 rounded mb-4">
+
+                        <option value="15000">
+                            Web Development - Rs.15000
+                        </option>
+
+                        <option value="18000">
+                            Data Science - Rs.18000
+                        </option>
+
+                        <option value="9000">
+                            UI/UX Design - Rs.9000
+                        </option>
+
+                    </select>
+
+                    <label class="block font-semibold mb-2">
+                        Number of Seats
+                    </label>
+
+                    <input type="number" id="seats" min="1" max="15" value="1" class="w-full border p-3 rounded mb-4"
+                        required>
+
+                    <button type="submit"
+                        class="w-full bg-blue-700 text-white p-3 rounded-lg font-bold hover:bg-blue-800">
+
+                        Enroll Now
+
+                    </button>
+
+                </form>
+
+                <!-- DYNAMIC OUTPUT -->
+                <div id="result" class="mt-5 text-center font-bold text-green-700">
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer id="contact" class="bg-blue-900 text-white text-center p-6">
+
+        <h2 class="text-xl font-bold mb-2">
+            Contact Us
+        </h2>
+
+        <p>Student Helpline: 9876543210</p>
+
+        <p>Office Hours: 9 AM - 5 PM</p>
+
+        <p class="mt-4">
+            © 2026 EduLearn. All Rights Reserved.
+        </p>
+
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script>
+
+        document.getElementById("enrollForm")
+            .addEventListener("submit", function (event) {
+
+                event.preventDefault();
+
+                // Get form values
+                let name = document.getElementById("name").value.trim();
+
+                let email = document.getElementById("email").value.trim();
+
+                let course = document.getElementById("course").value;
+
+                let seats = Number(document.getElementById("seats").value);
+
+                let result = document.getElementById("result");
+
+                // Email validation
+                let emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+                if (name === "" || !emailPattern.test(email)) {
+
+                    result.innerHTML = "Please enter valid details!";
+                    result.className = "mt-5 text-center text-red-600 font-bold";
+                    return;
+
+                }
+
+                // Seat validation
+                if (!Number.isInteger(seats) || seats < 1 || seats > 15) {
+
+                    result.innerHTML = "Seats must be between 1 and 15!";
+                    result.className = "mt-5 text-center text-red-600 font-bold";
+                    return;
+
+                }
+
+                // Calculate fee
+                let total = course * seats;
+
+                // Display result dynamically
+                result.className = "mt-5 text-center text-green-700 font-bold";
+
+                result.innerHTML =
+                    "Enrollment Successful!<br><br>" +
+                    "Name: " + name + "<br>" +
+                    "Email: " + email + "<br>" +
+                    "Seats: " + seats + "<br>" +
+                    "Total Fee: Rs. " + total;
+
+                // Reset form
+                document.getElementById("enrollForm").reset();
+
+            });
+
+    </script>
+
+</body>
+
+</html>
